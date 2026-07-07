@@ -1,0 +1,38 @@
+name: Analysis question
+description: Ask about an analysis workflow, assumption, output, or interpretation.
+title: "[Analysis]: "
+labels:
+  - analysis
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Keep public issues free of raw data, private paths, animal or participant identifiers, and unpublished sensitive details.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What analysis question or ambiguity should be resolved?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Link to the relevant script, function, notebook, figure, or documented workflow.
+    validations:
+      required: true
+  - type: textarea
+    id: attempted
+    attributes:
+      label: What you tried
+      description: Summarize any commands, checks, or comparisons already attempted.
+    validations:
+      required: false
+  - type: textarea
+    id: decision_needed
+    attributes:
+      label: Decision needed
+      description: If this needs a project decision, describe the options and the proposed default.
+    validations:
+      required: false

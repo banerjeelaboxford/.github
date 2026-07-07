@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Private or sensitive questions
+    url: https://www.pharm.ox.ac.uk/research/groups/banerjee-group
+    about: Do not post sensitive data, credentials, or unpublished private project details in public issues.
