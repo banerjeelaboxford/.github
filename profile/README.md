@@ -5,7 +5,7 @@ dynamics to flexibly guide decisions in changing environments.
 
 The lab is led by Abhishek Banerjee at the University of Oxford.
 
-Lab website: https://www.pharm.ox.ac.uk/research/groups/banerjee-group
+[Lab website](https://www.adaptive-decisions.com)
 
 ## What Lives Here
 
